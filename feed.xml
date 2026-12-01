@@ -4,7 +4,14 @@
     <title>UoN Current Students News (all)</title>
     <link>https://www.nottingham.ac.uk/currentstudents/news/news.aspx?category=all</link>
     <description>University of Nottingham student news</description>
-    <lastBuildDate>Mon, 30 Nov 2026 23:25:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 16:07:09 +0000</lastBuildDate>
+    <item>
+      <title>Moodle survey - tell us about your experience</title>
+      <link>https://www.nottingham.ac.uk/currentstudents/news/moodle-survey</link>
+      <guid isPermaLink="true">https://www.nottingham.ac.uk/currentstudents/news/moodle-survey</guid>
+      <description>Share your experience of using Moodle for the chance to win a £100 Amazon voucher.</description>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Respect matters: If something isn't right, speak up</title>
       <link>https://www.nottingham.ac.uk/currentstudents/news/respect-matters-if-something-isnt-right-speak-up</link>
@@ -67,13 +74,6 @@
       <guid isPermaLink="true">https://www.nottingham.ac.uk/currentstudents/news/microsoft-outage-affecting-outlook-sharepoint-teams-and-copilot</guid>
       <description>A global Microsoft outage is affecting a number of our Microsoft 365 services, including Outlook, Teams, SharePoint and Copilot.</description>
       <pubDate>Fri, 13 Nov 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Industrial action suspended</title>
-      <link>https://www.nottingham.ac.uk/currentstudents/news/industrial-action-suspended-1</link>
-      <guid isPermaLink="true">https://www.nottingham.ac.uk/currentstudents/news/industrial-action-suspended-1</guid>
-      <description>We are pleased to announce a suspension to the current industrial action after an agreement was reached today between the university and UCU colleagues.</description>
-      <pubDate>Wed, 11 Nov 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
