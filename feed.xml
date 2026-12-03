@@ -4,7 +4,14 @@
     <title>UoN Current Students News (all)</title>
     <link>https://www.nottingham.ac.uk/currentstudents/news/news.aspx?category=all</link>
     <description>University of Nottingham student news</description>
-    <lastBuildDate>Wed, 02 Dec 2026 13:53:13 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:35:22 +0000</lastBuildDate>
+    <item>
+      <title>Winter break opening hours</title>
+      <link>https://www.nottingham.ac.uk/currentstudents/news/winter-break-opening-hours-3</link>
+      <guid isPermaLink="true">https://www.nottingham.ac.uk/currentstudents/news/winter-break-opening-hours-3</guid>
+      <description>Services on campus may close or operate on a reduced schedule.</description>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Moodle survey - tell us about your experience</title>
       <link>https://www.nottingham.ac.uk/currentstudents/news/moodle-survey</link>
@@ -66,13 +73,6 @@
       <link>https://www.nottingham.ac.uk/currentstudents/news/industrial-action-suspended-further-details</link>
       <guid isPermaLink="true">https://www.nottingham.ac.uk/currentstudents/news/industrial-action-suspended-further-details</guid>
       <description>On Wednesday 11 November, an agreement was reached between the university and UCU colleagues. We are pleased to confirm that this means that the current period of industrial action has been suspended.</description>
-      <pubDate>Fri, 13 Nov 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Microsoft outage affecting Outlook, SharePoint, Teams and Copilot</title>
-      <link>https://www.nottingham.ac.uk/currentstudents/news/microsoft-outage-affecting-outlook-sharepoint-teams-and-copilot</link>
-      <guid isPermaLink="true">https://www.nottingham.ac.uk/currentstudents/news/microsoft-outage-affecting-outlook-sharepoint-teams-and-copilot</guid>
-      <description>A global Microsoft outage is affecting a number of our Microsoft 365 services, including Outlook, Teams, SharePoint and Copilot.</description>
       <pubDate>Fri, 13 Nov 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
