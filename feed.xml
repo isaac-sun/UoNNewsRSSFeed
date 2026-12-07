@@ -4,7 +4,14 @@
     <title>UoN Current Students News (all)</title>
     <link>https://www.nottingham.ac.uk/currentstudents/news/news.aspx?category=all</link>
     <description>University of Nottingham student news</description>
-    <lastBuildDate>Mon, 07 Dec 2026 08:14:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 21:56:22 +0000</lastBuildDate>
+    <item>
+      <title>International students - visa requirements</title>
+      <link>https://www.nottingham.ac.uk/currentstudents/news/international-students-visa-requirements-1</link>
+      <guid isPermaLink="true">https://www.nottingham.ac.uk/currentstudents/news/international-students-visa-requirements-1</guid>
+      <description>If you’re a student visa holder, here’s what you need to know to preserve your immigration status in the UK.</description>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Winter break opening hours</title>
       <link>https://www.nottingham.ac.uk/currentstudents/news/winter-break-opening-hours-3</link>
@@ -67,13 +74,6 @@
       <guid isPermaLink="true">https://www.nottingham.ac.uk/currentstudents/news/extenuating-circumstances-policy-4</guid>
       <description>The exam period is approaching and sometimes unforeseen events beyond your control, such as illness or injury, may affect your performance. Our extenuating circumstances (EC) policy is one of the options in place to support you.</description>
       <pubDate>Wed, 18 Nov 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Industrial action suspended – further details</title>
-      <link>https://www.nottingham.ac.uk/currentstudents/news/industrial-action-suspended-further-details</link>
-      <guid isPermaLink="true">https://www.nottingham.ac.uk/currentstudents/news/industrial-action-suspended-further-details</guid>
-      <description>On Wednesday 11 November, an agreement was reached between the university and UCU colleagues. We are pleased to confirm that this means that the current period of industrial action has been suspended.</description>
-      <pubDate>Fri, 13 Nov 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
