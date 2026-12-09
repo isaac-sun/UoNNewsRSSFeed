@@ -4,7 +4,14 @@
     <title>UoN Current Students News (all)</title>
     <link>https://www.nottingham.ac.uk/currentstudents/news/news.aspx?category=all</link>
     <description>University of Nottingham student news</description>
-    <lastBuildDate>Wed, 09 Dec 2026 05:47:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:00:13 +0000</lastBuildDate>
+    <item>
+      <title>An update on staff changes as a result of Future Nottingham 2</title>
+      <link>https://www.nottingham.ac.uk/currentstudents/news/an-update-on-staff-changes-as-a-result-of-future-nottingham-2-1</link>
+      <guid isPermaLink="true">https://www.nottingham.ac.uk/currentstudents/news/an-update-on-staff-changes-as-a-result-of-future-nottingham-2-1</guid>
+      <description>Working closely with our trade unions, we have reduced the number of staff still at risk of redundancy.</description>
+      <pubDate>Wed, 09 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>International students - visa requirements</title>
       <link>https://www.nottingham.ac.uk/currentstudents/news/international-students-visa-requirements-1</link>
@@ -66,13 +73,6 @@
       <link>https://www.nottingham.ac.uk/currentstudents/news/scams-targeting-international-students</link>
       <guid isPermaLink="true">https://www.nottingham.ac.uk/currentstudents/news/scams-targeting-international-students</guid>
       <description>International students in the UK have reported ongoing scam attempts. Learn more about the most common types of scams and find out what you can do to stay safe.</description>
-      <pubDate>Wed, 18 Nov 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Extenuating circumstances policy</title>
-      <link>https://www.nottingham.ac.uk/currentstudents/news/extenuating-circumstances-policy-4</link>
-      <guid isPermaLink="true">https://www.nottingham.ac.uk/currentstudents/news/extenuating-circumstances-policy-4</guid>
-      <description>The exam period is approaching and sometimes unforeseen events beyond your control, such as illness or injury, may affect your performance. Our extenuating circumstances (EC) policy is one of the options in place to support you.</description>
       <pubDate>Wed, 18 Nov 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
