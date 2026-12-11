@@ -4,7 +4,14 @@
     <title>UoN Current Students News (all)</title>
     <link>https://www.nottingham.ac.uk/currentstudents/news/news.aspx?category=all</link>
     <description>University of Nottingham student news</description>
-    <lastBuildDate>Thu, 10 Dec 2026 09:39:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:29:38 +0000</lastBuildDate>
+    <item>
+      <title>Scams targeting international students</title>
+      <link>https://www.nottingham.ac.uk/currentstudents/news/scams-targeting-international-students</link>
+      <guid isPermaLink="true">https://www.nottingham.ac.uk/currentstudents/news/scams-targeting-international-students</guid>
+      <description>International students in the UK have reported ongoing scam attempts. Learn more about the most common types of scams and find out what you can do to stay safe.</description>
+      <pubDate>Thu, 10 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>An update on staff changes as a result of Future Nottingham 2</title>
       <link>https://www.nottingham.ac.uk/currentstudents/news/an-update-on-staff-changes-as-a-result-of-future-nottingham-2-1</link>
@@ -67,13 +74,6 @@
       <guid isPermaLink="true">https://www.nottingham.ac.uk/currentstudents/news/qa-with-the-vice-chancellor-2</guid>
       <description>Join the Students' Union for an event discussing industrial action and Future Nottingham.</description>
       <pubDate>Thu, 19 Nov 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Scams targeting international students</title>
-      <link>https://www.nottingham.ac.uk/currentstudents/news/scams-targeting-international-students</link>
-      <guid isPermaLink="true">https://www.nottingham.ac.uk/currentstudents/news/scams-targeting-international-students</guid>
-      <description>International students in the UK have reported ongoing scam attempts. Learn more about the most common types of scams and find out what you can do to stay safe.</description>
-      <pubDate>Wed, 18 Nov 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
