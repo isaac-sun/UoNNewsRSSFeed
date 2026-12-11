@@ -4,7 +4,14 @@
     <title>UoN Current Students News (all)</title>
     <link>https://www.nottingham.ac.uk/currentstudents/news/news.aspx?category=all</link>
     <description>University of Nottingham student news</description>
-    <lastBuildDate>Fri, 11 Dec 2026 03:29:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:54:34 +0000</lastBuildDate>
+    <item>
+      <title>Beware of phishing emails</title>
+      <link>https://www.nottingham.ac.uk/currentstudents/news/beware-of-phishing-emails</link>
+      <guid isPermaLink="true">https://www.nottingham.ac.uk/currentstudents/news/beware-of-phishing-emails</guid>
+      <description>The university is aware of reports that some individuals may be receiving communications asking for tuition fee payments. This is a scam and these communications have not been sent on behalf of the university or any other reputable organisation. Do not engage with them.</description>
+      <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Scams targeting international students</title>
       <link>https://www.nottingham.ac.uk/currentstudents/news/scams-targeting-international-students</link>
@@ -67,13 +74,6 @@
       <guid isPermaLink="true">https://www.nottingham.ac.uk/currentstudents/news/driving-sustainability-and-community-join-fareshare-sessions</guid>
       <description>The university is hosting a number of pop-up Re-Store FareShare shops across our three campuses, to help tackle food waste and provide students with the opportunity to buy quality surplus food at a low cost.</description>
       <pubDate>Fri, 20 Nov 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Q&amp;A with the Vice-Chancellor</title>
-      <link>https://www.nottingham.ac.uk/currentstudents/news/qa-with-the-vice-chancellor-2</link>
-      <guid isPermaLink="true">https://www.nottingham.ac.uk/currentstudents/news/qa-with-the-vice-chancellor-2</guid>
-      <description>Join the Students' Union for an event discussing industrial action and Future Nottingham.</description>
-      <pubDate>Thu, 19 Nov 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
